@@ -121,3 +121,4 @@ jupyter notebook notebooks/sim_rental_kendaraan_fleet_pipeline.ipynb
 <!-- Audit Sync: 09:00:58.659765 #10 -->
 <!-- Audit Sync: 09:00:35.986924 #6 -->
 <!-- Audit Sync: 09:00:37.596155 #7 -->
+<!-- Audit Sync: 09:01:46.487086 #13 -->
